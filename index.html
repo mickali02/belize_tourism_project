@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belize Tourism Analytics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <div class="dashboard-header">
+        <div class="logo-section">
+            <h2>BELIZE TOURISM ANALYTICS</h2>
+        </div>
+        <div class="controls">
+            <label>Year:</label>
+            <select id="yearSelect">
+                <option value="2022">2022</option>
+                <option value="2023">2023</option>
+                <option value="2024" selected>2024</option>
+            </select>
+        </div>
+    </div>
+
+    <!-- Main Container -->
+    <div class="dashboard-container">
+        <!-- KPI Cards -->
+        <div class="kpi-grid">
+            <div class="kpi-card">
+                <div class="kpi-title">Total Arrivals</div>
+                <div class="kpi-value" id="kpi-total">0</div>
+            </div>
+            <div class="kpi-card">
+                <div class="kpi-title">Peak Month</div>
+                <div class="kpi-value" id="kpi-max-month">-</div>
+                <div class="kpi-sub" id="kpi-max-value">0 visitors</div>
+            </div>
+            <div class="kpi-card">
+                <div class="kpi-title">Avg. Monthly</div>
+                <div class="kpi-value" id="kpi-avg">0</div>
+            </div>
+            <div class="kpi-card accent-orange">
+                <div class="kpi-title">Cruise Arrivals</div>
+                <div class="kpi-value" id="kpi-cruise">0</div>
+            </div>
+        </div>
+
+        <!-- Charts Grid -->
+        <div class="charts-grid">
+            <!-- Monthly Trend - Spans 2 rows -->
+            <div class="chart-card span-rows">
+                <div class="chart-header">Monthly Visitor Trends</div>
+                <div class="chart-content" id="chart-monthly"></div>
+            </div>
+
+            <!-- Nationality -->
+            <div class="chart-card">
+                <div class="chart-header">Visitor Demographics</div>
+                <div class="chart-content" id="chart-nationality"></div>
+            </div>
+
+            <!-- Insights Card -->
+            <div class="chart-card insights-card">
+                <div class="chart-header">Key Insights</div>
+                <div class="chart-content">
+                    <div class="insight-item">
+                        Tourism shows distinct seasonality with peaks in <strong>March</strong> and <strong>December</strong>.
+                    </div>
+                    <div class="insight-item">
+                        The <strong>United States</strong> remains the dominant source market, followed by Europe.
+                    </div>
+                    <div class="insight-item">
+                        <strong>Cruise tourism</strong> volume significantly exceeds overnight stays.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Port of Entry -->
+            <div class="chart-card">
+                <div class="chart-header">Port of Entry</div>
+                <div class="chart-content" id="chart-ports"></div>
+            </div>
+
+            <!-- Market Segment -->
+            <div class="chart-card">
+                <div class="chart-header">Market Segment</div>
+                <div class="chart-content" id="chart-comparison"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Tooltip -->
+    <div id="tooltip"></div>
+
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
