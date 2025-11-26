@@ -45,49 +45,60 @@
             </div>
         </div>
 
-        <!-- Charts Grid -->
-        <div class="charts-grid">
-            <!-- Monthly Trend - Spans 2 rows -->
-            <div class="chart-card span-rows">
-                <div class="chart-header">Monthly Visitor Trends</div>
-                <div class="chart-content" id="chart-monthly"></div>
-            </div>
+ <!-- Charts Grid -->
+<div class="charts-grid">
+    <!-- Monthly Trend - NOW FULL WIDTH AT TOP -->
+    <div class="chart-card span-full">
+        <div class="chart-header">
+            Monthly Visitor Trends
+            <button class="export-btn" onclick="saveChart('chart-monthly')">📷</button>
+        </div>
+        <div class="chart-content" id="chart-monthly"></div>
+    </div>
 
-            <!-- Nationality -->
-            <div class="chart-card">
-                <div class="chart-header">Visitor Demographics</div>
-                <div class="chart-content" id="chart-nationality"></div>
-            </div>
+    <!-- Nationality -->
+    <div class="chart-card">
+        <div class="chart-header">
+            Visitor Demographics
+            <button class="export-btn" onclick="saveChart('chart-nationality')">📷</button>
+        </div>
+        <div class="chart-content" id="chart-nationality"></div>
+    </div>
 
-            <!-- Insights Card -->
-            <div class="chart-card insights-card">
-                <div class="chart-header">Key Insights</div>
-                <div class="chart-content">
-                    <div class="insight-item">
-                        Tourism shows distinct seasonality with peaks in <strong>March</strong> and <strong>December</strong>.
-                    </div>
-                    <div class="insight-item">
-                        The <strong>United States</strong> remains the dominant source market, followed by Europe.
-                    </div>
-                    <div class="insight-item">
-                        <strong>Cruise tourism</strong> volume significantly exceeds overnight stays.
-                    </div>
-                </div>
-            </div>
+    <!-- Port of Entry -->
+    <div class="chart-card">
+        <div class="chart-header">
+            Port of Entry
+            <button class="export-btn" onclick="saveChart('chart-ports')">📷</button>
+        </div>
+        <div class="chart-content" id="chart-ports"></div>
+    </div>
 
-            <!-- Port of Entry -->
-            <div class="chart-card">
-                <div class="chart-header">Port of Entry</div>
-                <div class="chart-content" id="chart-ports"></div>
+    <!-- Insights Card (Moved here to balance grid) -->
+    <div class="chart-card insights-card">
+        <div class="chart-header">Key Insights</div>
+        <div class="chart-content">
+            <div class="insight-item">
+                Tourism shows distinct seasonality with peaks in <strong>March</strong> and <strong>December</strong>.
             </div>
-
-            <!-- Market Segment -->
-            <div class="chart-card">
-                <div class="chart-header">Market Segment</div>
-                <div class="chart-content" id="chart-comparison"></div>
+            <div class="insight-item">
+                The <strong>United States</strong> remains the dominant source market, followed by Europe.
+            </div>
+            <div class="insight-item">
+                <strong>Cruise tourism</strong> volume significantly exceeds overnight stays.
             </div>
         </div>
     </div>
+    
+    <!-- Market Segment (If you want this, it will drop to a new row or you can span it) -->
+     <div class="chart-card span-full">
+        <div class="chart-header">
+            Market Segment
+             <button class="export-btn" onclick="saveChart('chart-comparison')">📷</button>
+        </div>
+        <div class="chart-content" id="chart-comparison"></div>
+    </div>
+</div>
 
     <!-- Tooltip -->
     <div id="tooltip"></div>
